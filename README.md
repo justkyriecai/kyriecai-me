@@ -1,6 +1,6 @@
 # Kyrie Cai
 
-Inference optimization, agent infra. Full-Stack Engineer / Performance Enthusiast.
+Building inference engine for live intelligence.
 
 Former researcher @ HCP Lab (SYSU) · InPlus Lab (SYSU). Now at NUS LV Lab.
 
